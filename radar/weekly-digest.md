@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-01 (UTC)
+
+Top items:
+
+- **DefenseComposer: Knowledge-Guided Defense Stacking Against Indirect Prompt Injection** (2026-11-27) [Prompt Injection]  
+  https://arxiv.org/abs/2611.37071v1
+
+- **Prompt Injection Detection using DeBERTa-v3: A Position-Neutral Dataset for AI Security** (2026-11-26) [Prompt Injection]  
+  https://arxiv.org/abs/2611.36622v1
+
+- **Kernel-Layer Runtime Defense for LLM Agents Against Indirect Prompt Injection** (2026-11-26) [Prompt Injection]  
+  https://arxiv.org/abs/2611.36530v1
+
+- **SudoBench: A Contextual Authorization Benchmark for LLM Agents** (2026-11-26) [Prompt Injection]  
+  https://arxiv.org/abs/2611.35886v1
+
+- **Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems** (2026-11-25) [Prompt Injection]  
+  https://arxiv.org/abs/2611.35150v1
+
+- **Latent-in-the-Middle: On the Security of Cross-Model Latent Communication in Multi-Agent Systems** (2026-11-25) [Agent & Tool Security]  
+  https://arxiv.org/abs/2611.34278v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-11-29 (UTC)
 
 Top items:
