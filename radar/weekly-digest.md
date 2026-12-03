@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-03 (UTC)
+
+Top items:
+
+- **Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review** (2026-12-02) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.03697v1
+
+- **AETHON: Deterministic Pre-Inference Defense for LLM Prompt Injection** (2026-12-01) [Prompt Injection]  
+  https://arxiv.org/abs/2612.02318v1
+
+- **Blocked Is Not Fixed: Validating C/C++ Spatial Out-of-Bounds Patches with Counterexamples and Runtime Evidence** (2026-12-01) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.01207v1
+
+- **Refusal Steering Creates Capable and Dangerous Agents** (2026-12-01) [Prompt Injection]  
+  https://arxiv.org/abs/2612.01145v1
+
+- **A Persuaded Agent Cannot Persuade the Checker: Verified Differential Privacy Configuration by LLM Agents under Malicious Requesters** (2026-12-01) [Prompt Injection]  
+  https://arxiv.org/abs/2612.00864v1
+
+- **SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems** (2026-12-01) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.00859v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-01 (UTC)
 
 Top items:
