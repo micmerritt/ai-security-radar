@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-06 (UTC)
+
+Top items:
+
+- **HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification** (2026-12-03) [Prompt Injection]  
+  https://arxiv.org/abs/2612.05954v1
+
+- **DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance** (2026-12-03) [Prompt Injection]  
+  https://arxiv.org/abs/2612.05556v1
+
+- **Prompt Injection as a Systemic Vulnerability in LLM-Based Tools: Threat Models, Empirical Analysis, and Mitigation Strategies** (2026-12-03) [Prompt Injection]  
+  https://arxiv.org/abs/2612.04847v1
+
+- **Separating Injection Presence from Executor Compromise in Residual-Stream Probes of Multi-Agent LLM Pipelines** (2026-12-02) [Prompt Injection]  
+  https://arxiv.org/abs/2612.04649v1
+
+- **Re-Grading Prompt-Injection Benchmarks by Replay: Check Defects, Grader Choice, and the Decisions Built on Them** (2026-12-02) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.04580v1
+
+- **Fast but Forgetful: Cross-Agent KV Reuse Breaks Decision Fidelity in LLM Security Review** (2026-12-02) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.03697v2
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-05 (UTC)
 
 Top items:
