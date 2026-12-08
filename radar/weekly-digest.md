@@ -4,6 +4,38 @@
 
 Top items:
 
+- **Obfuscation as the Next Stage of Prompt Injections** (2026-12-07) [Prompt Injection]  
+  https://arxiv.org/abs/2612.11588v1
+
+- **Keeping Safety Monitors When the Model Changes** (2026-12-07) [Prompt Injection]  
+  https://arxiv.org/abs/2612.11554v1
+
+- **Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models** (2026-12-07) [Prompt Injection]  
+  https://arxiv.org/abs/2612.11370v1
+
+- **NXDirection: Bringing the NX-bit to the Residual Stream** (2026-12-07) [Prompt Injection]  
+  https://arxiv.org/abs/2612.11013v1
+
+- **Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots** (2026-12-06) [Prompt Injection]  
+  https://arxiv.org/abs/2612.09713v1
+
+- **Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems** (2026-12-06) [Prompt Injection]  
+  https://arxiv.org/abs/2612.09306v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
+## Radar Run — 2026-12-08 (UTC)
+
+Top items:
+
 - **Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64** (2026-12-04) [Model Extraction & Privacy]  
   https://arxiv.org/abs/2612.07540v1
 
