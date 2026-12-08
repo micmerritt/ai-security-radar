@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-08 (UTC)
+
+Top items:
+
+- **Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64** (2026-12-04) [Model Extraction & Privacy]  
+  https://arxiv.org/abs/2612.07540v1
+
+- **CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues** (2026-12-04) [Other (Review)]  
+  https://arxiv.org/abs/2612.07401v1
+
+- **MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents** (2026-12-04) [Prompt Injection]  
+  https://arxiv.org/abs/2612.07271v1
+
+- **SoK: Security Benchmarking for Autonomous AI Agents** (2026-12-04) [Prompt Injection]  
+  https://arxiv.org/abs/2612.06948v1
+
+- **HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification** (2026-12-03) [Prompt Injection]  
+  https://arxiv.org/abs/2612.05954v1
+
+- **DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance** (2026-12-03) [Prompt Injection]  
+  https://arxiv.org/abs/2612.05556v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-06 (UTC)
 
 Top items:

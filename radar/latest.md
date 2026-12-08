@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-06**_
+_Last updated (UTC): **2026-12-08**_
 
 ## What this is
 
@@ -13,6 +13,20 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents**  
+- **Date:** 2026-12-04
+- **Authors:** Gongjie Zhang, Lanting Zeng, Hang-Yu Fan et al.
+- **Link:** https://arxiv.org/abs/2612.07271v1
+- **Security insight:** Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**SoK: Security Benchmarking for Autonomous AI Agents**  
+- **Date:** 2026-12-04
+- **Authors:** Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
+- **Link:** https://arxiv.org/abs/2612.06948v1
+- **Security insight:** Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **HypOC: Hypothetical Output Conditioned Prompting for Ranking-Based Classification**  
 - **Date:** 2026-12-03
@@ -63,35 +77,14 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** LLM assistants are being proposed to turn data-release requests into differential privacy (DP) configurations: the mechanism, sensitivity, noise scale and privacy budget. We study what happens when the requester wants more accuracy than the privacy policy…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Source Exclusion and Datamarking in Scientific Claim Verification under Prompt Injection**  
-- **Date:** 2026-11-30
-- **Authors:** Kainan Zhou, Janet Sung, Lu Yi et al.
-- **Link:** https://arxiv.org/abs/2612.00409v1
-- **Security insight:** Can a fact verifier lose the evidence for a conclusion even when the relevant abstract stays in view? We study this question on 20 SciFact claims, keeping two abstracts fixed and varying a third source, a procedural note. Qwen3-8B initially returns the…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### Model Extraction & Privacy
 
-**What Do Evaluations of LLM Defenses Report? An Audit of Papers on Jailbreak and Prompt Injection Defenses**  
-- **Date:** 2026-11-30
-- **Authors:** Abrar Alotaibi, Muhammad Shahid Jabbar, Sadam Al-Azani et al.
-- **Link:** https://arxiv.org/abs/2612.00254v1
-- **Security insight:** Defenses against jailbreak and prompt injection attacks on large language models are compared by their attack success rates, which mean little if the paper does not say how they were measured. To see how they are evaluated, we coded three groups of papers…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer**  
-- **Date:** 2026-11-30
-- **Authors:** Engin Deniz Alpman, Hüseyin Oktay Altun
-- **Link:** https://arxiv.org/abs/2611.41870v2
-- **Security insight:** Linear probes on frozen language model activations cheaply monitor safety, truthfulness, and prompt injection, yet require retraining across model upgrades. Can read-only probes transfer across models from unlabeled text? Across six models from four families…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-### RAG & Retrieval Attacks
-
-**SPAR: Sparse-space Poisoning Attack on Retrieval-Augmented Generation Systems**  
-- **Date:** 2026-12-01
-- **Authors:** Qingyuan Zheng, Min Ren, Saihui Hou et al.
-- **Link:** https://arxiv.org/abs/2612.00859v1
-- **Security insight:** Retrieval-Augmented Generation (RAG) mitigates large language model hallucinations and provides up-to-date and domain-specific knowledge by retrieving facts from external databases, but this architecture introduces a severe attack surface for knowledge…
-- **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
+**Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64**  
+- **Date:** 2026-12-04
+- **Authors:** Mathis Ayma, Damian Vizár, Giulio Masinelli
+- **Link:** https://arxiv.org/abs/2612.07540v1
+- **Security insight:** Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. Since the paper of Carlini, Jagielski and Mironov at CRYPTO 2020, a line of work has made these attacks faster and able to reach…
+- **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
 
 ### Agent & Tool Security
 
@@ -115,3 +108,12 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Link:** https://arxiv.org/abs/2612.01207v1
 - **Security insight:** Accepting security patches solely because the original proof-of-vulnerability (PoV) input no longer crashes admits incomplete fixes with residual paths, yet our empirical study shows only 14.3% of refutation rationales from LLM vulnerability verifiers are…
 - **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
+
+### Other (Review)
+
+**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**  
+- **Date:** 2026-12-04
+- **Authors:** Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo et al.
+- **Link:** https://arxiv.org/abs/2612.07401v1
+- **Security insight:** Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs…
+- **Build idea:** Turn this into a repeatable check: a small reproducer, dataset slice, or CI test for the described risk.
