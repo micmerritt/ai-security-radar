@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-08**_
+_Last updated (UTC): **2026-12-10**_
 
 ## What this is
 
@@ -13,6 +13,48 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**  
+- **Date:** 2026-12-09
+- **Authors:** Xinlong Xu, Leiming Yan
+- **Link:** https://arxiv.org/abs/2612.14246v1
+- **Security insight:** Graph Retrieval-Augmented Generation (GraphRAG) can expose source text that was not itself ranked for query relevance. Prior attacks on conventional RAG target passage retrieval or answer generation, while attacks on GraphRAG typically target graph knowledge…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests**  
+- **Date:** 2026-12-08
+- **Authors:** Daniele Comi
+- **Link:** https://arxiv.org/abs/2612.14080v1
+- **Security insight:** AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats**  
+- **Date:** 2026-12-08
+- **Authors:** Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.
+- **Link:** https://arxiv.org/abs/2612.13226v1
+- **Security insight:** Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**  
+- **Date:** 2026-12-08
+- **Authors:** Hemanth HM
+- **Link:** https://arxiv.org/abs/2612.12539v1
+- **Security insight:** Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**  
+- **Date:** 2026-12-08
+- **Authors:** Qiang Yu, Chuanyi Liu
+- **Link:** https://arxiv.org/abs/2612.12436v1
+- **Security insight:** Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection**  
+- **Date:** 2026-12-08
+- **Authors:** Shazid Bin Zaman, Sohan Gyawali, Ciprian Popoviciu et al.
+- **Link:** https://arxiv.org/abs/2612.12274v1
+- **Security insight:** Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Obfuscation as the Next Stage of Prompt Injections**  
 - **Date:** 2026-12-07
@@ -42,78 +84,38 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** Indirect prompt injection attacks exploit the absence of any enforced boundary between instructions and data in the shared token stream of a language model. We show that such a boundary is nevertheless encoded as a linear direction in the residual stream,…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Eggshell: Benchmarking Automated Attacks on AI Agents with Threat Snapshots**  
-- **Date:** 2026-12-06
-- **Authors:** Mateo Rojas-Carulla, Julia Bazińska, Henrique Da Silva Gameiro et al.
-- **Link:** https://arxiv.org/abs/2612.09713v1
-- **Security insight:** An AI agent's susceptibility to prompt injection depends on both its harness and its underlying large language model (LLM). Agents routinely access untrusted sources and tools through which attackers can influence their behavior. Existing prompt-injection…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Livelock in the Agent Harness: Delegation-Induced Liveness Failure in LLM Systems**  
-- **Date:** 2026-12-06
-- **Authors:** Mohammad Hasan, Aciful Khan, Hadi Rashid et al.
-- **Link:** https://arxiv.org/abs/2612.09306v1
-- **Security insight:** Agent harnesses increasingly decide termination outside the model: a harness-level completion check must clear a threshold reported by a delegated external channel. We show that an outsider who controls a single schema-valid endpoint can hold that threshold…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Sentinel: Vetting Agent Skills at the NLIP Tool Boundary**  
-- **Date:** 2026-12-05
-- **Authors:** Uday Bhardwaj, Sagar Samtani
-- **Link:** https://arxiv.org/abs/2612.09027v1
-- **Security insight:** AI agents are increasingly used to automate software engineering and other high-impact tasks. However, these agents often rely on third-party agent skills (i.e., folders of instructions and scripts) that can harbor malicious code and instructions.…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**MobileWorld-Safety: Benchmarking Safe and Compliant Mobile-Use Agents**  
-- **Date:** 2026-12-04
-- **Authors:** Gongjie Zhang, Lanting Zeng, Hang-Yu Fan et al.
-- **Link:** https://arxiv.org/abs/2612.07271v1
-- **Security insight:** Mobile-use agents that operate smartphones through graphical user interfaces are advancing from research prototypes to commercial personal assistants. Their access to personal data, payments, and device settings makes safety a central challenge for…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**SoK: Security Benchmarking for Autonomous AI Agents**  
-- **Date:** 2026-12-04
-- **Authors:** Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera et al.
-- **Link:** https://arxiv.org/abs/2612.06948v1
-- **Security insight:** Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
 ### RAG & Retrieval Attacks
 
-**What's in a style: steering a reasoning model's response to prompt injections**  
-- **Date:** 2026-12-06
-- **Authors:** Michael Mulligan
-- **Link:** https://arxiv.org/abs/2612.09284v1
-- **Security insight:** We study prompt injections in reasoning language models. From the chain of thought of gpt-oss-20b, we build a decision vector in its states that steers the model's response to an injection. We build the vector from a single injected text; remarkably, it also…
+**Poisoning Multimodal RAG Through Visual Content Alone: Attacks, Analysis, and Defenses**  
+- **Date:** 2026-12-08
+- **Authors:** Rujin Liang, Siyuan Chen, Zhongpu Chen et al.
+- **Link:** https://arxiv.org/abs/2612.12639v1
+- **Security insight:** Multimodal retrieval-augmented generation (RAG) is vulnerable to visual knowledge poisoning when retrieved images misrepresent query-relevant facts. Prior work on multimodal RAG poisoning largely targets these systems through textual payloads, such as…
 - **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
 
-**Threshold-able Hybrid Search on Metadata and Text with Applications to Agentic Memory Stores in Security**  
-- **Date:** 2026-12-04
-- **Authors:** Anna Bertiger, Beth Bell, Bobby Filar
-- **Link:** https://arxiv.org/abs/2612.08363v1
-- **Security insight:** Agentic memory has become a useful tool in many agentic applications. We argue for the particular importance of agentic memory where not recalling a memory if there is no relevant memory available, especially in the cyber security setting. We propose such a…
-- **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
+### Poisoning & Backdoors
 
-### Model Extraction & Privacy
+**CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs**  
+- **Date:** 2026-12-08
+- **Authors:** Zijian Zhang, Zhen Zeng, Zhongshu Gu et al.
+- **Link:** https://arxiv.org/abs/2612.13899v1
+- **Security insight:** Coding agents can now program robots by iteratively developing code in simulation and delivering a standalone program that runs without the agent in the loop. However, this emerging programming paradigm introduces a new security risk: attacks against a…
+- **Build idea:** Build a minimal poisoning simulator plus simple detectors (trigger search, label flip tests, anomaly baselines).
 
-**LLMXray: Automated Reconstruction of On-Device Foundation Models from Mobile Applications**  
-- **Date:** 2026-12-05
-- **Authors:** Mohammed Al Duniawi, Tushar Nayan, Ziqi Zhang et al.
-- **Link:** https://arxiv.org/abs/2612.08650v1
-- **Security insight:** Large language models (LLMs), a prominent class of foundation models, are increasingly deployed on mobile devices, exposing locally deployed model artifacts and execution dependencies to adversaries who control the device. Existing mobile model extraction…
-- **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
+### Adversarial ML
 
-**Cryptanalytic Extraction of Deeper Quantized Neural Networks Beyond float64**  
-- **Date:** 2026-12-04
-- **Authors:** Mathis Ayma, Damian Vizár, Giulio Masinelli
-- **Link:** https://arxiv.org/abs/2612.07540v1
-- **Security insight:** Cryptanalytic model extraction recovers the parameters of a neural network, up to its symmetries, from black-box queries alone. Since the paper of Carlini, Jagielski and Mironov at CRYPTO 2020, a line of work has made these attacks faster and able to reach…
-- **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
+**Agentic AI Red Teaming Framework in the Military Domain**  
+- **Date:** 2026-12-08
+- **Authors:** Clara Maathuis, Kasper Cools, Danial Hawari
+- **Link:** https://arxiv.org/abs/2612.13035v1
+- **Security insight:** As Artificial Intelligence (AI) becomes increasingly embedded in military decision-making and operational systems, developments that take a rigorous and mission-oriented approach to adversarial assessment are necessary. To this end, this research introduces…
+- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
 
-### Other (Review)
+### Agent & Tool Security
 
-**CouncilAttack: Red Teaming LLMs with a Deliberative Council over Fabricated Multi-Turn Dialogues**  
-- **Date:** 2026-12-04
-- **Authors:** Francisco J. Cortés-Delgado, Mario Rodríguez Béjar, Giulio Zizzo et al.
-- **Link:** https://arxiv.org/abs/2612.07401v1
-- **Security insight:** Automated red teaming is widely used to surface LLM jailbreaks before deployment, yet most automated attackers draw their proposals from a single model. We present CouncilAttack, a closed-loop red-teaming framework in which a council of peer attacker LLMs…
-- **Build idea:** Turn this into a repeatable check: a small reproducer, dataset slice, or CI test for the described risk.
+**LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**  
+- **Date:** 2026-12-08
+- **Authors:** Baicheng Chen, Anirudh Satheesh, Lingzhi Yuan et al.
+- **Link:** https://arxiv.org/abs/2612.12681v1
+- **Security insight:** Latent communication lets language-model agents exchange continuous representations directly, but removes the textual handoffs inspected by conventional text-based monitors. We introduce LatentShield, which combines a two-scale communication architecture with…
+- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.

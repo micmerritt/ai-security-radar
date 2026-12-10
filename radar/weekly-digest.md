@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-10 (UTC)
+
+Top items:
+
+- **BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection** (2026-12-09) [Prompt Injection]  
+  https://arxiv.org/abs/2612.14246v1
+
+- **GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests** (2026-12-08) [Prompt Injection]  
+  https://arxiv.org/abs/2612.14080v1
+
+- **CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs** (2026-12-08) [Poisoning & Backdoors]  
+  https://arxiv.org/abs/2612.13899v1
+
+- **Securing LLM-Based Resume Parsing Systems from Adversarial Document Threats** (2026-12-08) [Prompt Injection]  
+  https://arxiv.org/abs/2612.13226v1
+
+- **Agentic AI Red Teaming Framework in the Military Domain** (2026-12-08) [Adversarial ML]  
+  https://arxiv.org/abs/2612.13035v1
+
+- **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring** (2026-12-08) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.12681v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-08 (UTC)
 
 Top items:
