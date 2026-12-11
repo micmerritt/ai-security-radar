@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-10**_
+_Last updated (UTC): **2026-12-11**_
 
 ## What this is
 
@@ -14,6 +14,34 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 
 ### Prompt Injection
 
+**SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**  
+- **Date:** 2026-12-10
+- **Authors:** Yifei Wang, Kaiyao Hou, Junqin Huang et al.
+- **Link:** https://arxiv.org/abs/2612.16134v1
+- **Security insight:** Tool-using large language model (LLM) agents can manipulate local files, system processes, and external web services to automate complex real-world workflows. However, existing agent platforms adopt persistent full-task permission models. Such overbroad,…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Authorizing Agent Tool Calls on Clean Model State**  
+- **Date:** 2026-12-09
+- **Authors:** Xu Zheng, Shouwei Gao, Chao Shi et al.
+- **Link:** https://arxiv.org/abs/2612.15274v1
+- **Security insight:** Large language model (LLM) agents read emails, documents, and web pages written by third parties, and then call tools, such as sending email or transferring money, with the user's authority. Instructions hidden in that content, known as indirect prompt…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents**  
+- **Date:** 2026-12-09
+- **Authors:** Harini Dandu, Varun Vankineni
+- **Link:** https://arxiv.org/abs/2612.15167v1
+- **Security insight:** Security evaluation for medical generative AI still relies on static benchmarks utilizing fixed targets, fixed environments, and aggregate scores. These tests support regression and comparison, but provide weak evidence about deployed, tool-using medical…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Agentic AI Systems as Digital Insiders: The MA-STITM Framework for Multi-Agent Insider Threat Detection and Control**  
+- **Date:** 2026-12-09
+- **Authors:** Chandan Vedavyas, Anand Rao
+- **Link:** https://arxiv.org/abs/2612.14289v1
+- **Security insight:** Autonomous AI agents deployed in enterprises hold valid credentials, operate inside organizational trust boundaries, and execute consequential actions without per-action human approval: the same structural conditions that insider threat research identifies as…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
 **BadCarrier: Exploiting GraphRAG Retrieval Interfaces for Prompt Injection**  
 - **Date:** 2026-12-09
 - **Authors:** Xinlong Xu, Leiming Yan
@@ -24,7 +52,7 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 **GAIT: Verifying AI Agents' Conduct Against Their Declared Intent with Goal-Conditioned World Models and Anytime-Valid Tests**  
 - **Date:** 2026-12-08
 - **Authors:** Daniele Comi
-- **Link:** https://arxiv.org/abs/2612.14080v1
+- **Link:** https://arxiv.org/abs/2612.14080v2
 - **Security insight:** AI agents act under a declaration: a task, a mandate, or an objective announced to another agent. Prompt injection, a compromised tool or a misaligned model can make an agent pursue something else while every individual action remains permitted. We present…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
@@ -47,41 +75,6 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Authors:** Qiang Yu, Chuanyi Liu
 - **Link:** https://arxiv.org/abs/2612.12436v1
 - **Security insight:** Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Layered Role Authorization for LLM-Enabled Smart-Home Assistants: Execution-Time Enforcement Against Prompt Injection**  
-- **Date:** 2026-12-08
-- **Authors:** Shazid Bin Zaman, Sohan Gyawali, Ciprian Popoviciu et al.
-- **Link:** https://arxiv.org/abs/2612.12274v1
-- **Security insight:** Large language model (LLM)-enabled smart-home assistants translate natural-language requests and contextual information into operations that change the state of Internet of Things (IoT) devices. Prompt injection can manipulate these systems into proposing…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Obfuscation as the Next Stage of Prompt Injections**  
-- **Date:** 2026-12-07
-- **Authors:** Andrei Baroian, Jie Zhang, Avital Shafran et al.
-- **Link:** https://arxiv.org/abs/2612.11588v1
-- **Security insight:** Prompt injection attacks are typically written in plain text, so anyone who finds one can read what it does. Malware started out the same way, but improved defenses pushed attackers toward ever more sophisticated obfuscation. We show that promptware will…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Keeping Safety Monitors When the Model Changes**  
-- **Date:** 2026-12-07
-- **Authors:** Antonio-Gabriel Chacón Menke, Marcos Galván-López
-- **Link:** https://arxiv.org/abs/2612.11554v1
-- **Security insight:** Linear detectors on an LLM's activations can scan every reply for safety-relevant behaviours, such as harmful content, prompt injection or a drift away from its assistant persona. They are cheap to run and can give a signal before the model finishes replying,…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Careful with your Decisions: Attacking LLMs with Shared-backbone Decision Models**  
-- **Date:** 2026-12-07
-- **Authors:** Yusuf Hussein, Kobe Sauwens, Tim Van hamme et al.
-- **Link:** https://arxiv.org/abs/2612.11370v1
-- **Security insight:** Model providers expose large language models (LLMs) as black boxes, through APIs that return little more than the model's output. This makes attacks such as jailbreaking, prompt injection, and model distillation more difficult and expensive. We show that…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**NXDirection: Bringing the NX-bit to the Residual Stream**  
-- **Date:** 2026-12-07
-- **Authors:** Tamás Vörös
-- **Link:** https://arxiv.org/abs/2612.11013v1
-- **Security insight:** Indirect prompt injection attacks exploit the absence of any enforced boundary between instructions and data in the shared token stream of a language model. We show that such a boundary is nevertheless encoded as a linear direction in the residual stream,…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 ### RAG & Retrieval Attacks
@@ -112,6 +105,13 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
 
 ### Agent & Tool Security
+
+**What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security**  
+- **Date:** 2026-12-09
+- **Authors:** Hyejun Jeong, Peter Snyder, Yan Zhu et al.
+- **Link:** https://arxiv.org/abs/2612.15715v1
+- **Security insight:** Browser agents operate on browsers optimized around human limitations, despite facing very different constraints. Humans need browsers to be fast and highly interactive, and often struggle to make accurate security decisions from the single URL presented in…
+- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
 
 **LatentShield: Composable Latent Multi-Agent Systems with Decision-Boundary Monitoring**  
 - **Date:** 2026-12-08
