@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-14 (UTC)
+
+Top items:
+
+- **RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents** (2026-12-11) [Prompt Injection]  
+  https://arxiv.org/abs/2612.18054v1
+
+- **TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection** (2026-12-11) [Prompt Injection]  
+  https://arxiv.org/abs/2612.17952v1
+
+- **SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents** (2026-12-10) [Prompt Injection]  
+  https://arxiv.org/abs/2612.16134v1
+
+- **What the DOM Forgets: Provenance, Relevance, and Browser-Agent Security** (2026-12-09) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.15715v1
+
+- **Authorizing Agent Tool Calls on Clean Model State** (2026-12-09) [Prompt Injection]  
+  https://arxiv.org/abs/2612.15274v1
+
+- **Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents** (2026-12-09) [Prompt Injection]  
+  https://arxiv.org/abs/2612.15167v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-13 (UTC)
 
 Top items:

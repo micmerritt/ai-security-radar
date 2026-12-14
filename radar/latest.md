@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-13**_
+_Last updated (UTC): **2026-12-14**_
 
 ## What this is
 
@@ -13,6 +13,20 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**  
+- **Date:** 2026-12-11
+- **Authors:** Xiangcheng Zhan, Zile Chen
+- **Link:** https://arxiv.org/abs/2612.18054v1
+- **Security insight:** Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**  
+- **Date:** 2026-12-11
+- **Authors:** Ruofan Liu, Yun Lin, Jin Song Dong
+- **Link:** https://arxiv.org/abs/2612.17952v1
+- **Security insight:** Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **SnapClaw: Enforcing Stepwise Least Privilege via Permission-Flow Control for Tool-Using LLM Agents**  
 - **Date:** 2026-12-10
@@ -61,20 +75,6 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Authors:** Sai Yashwant, Siddhartha Jain, Shreyash Gupta et al.
 - **Link:** https://arxiv.org/abs/2612.13226v1
 - **Security insight:** Resume parsing systems increasingly combine local text extraction, optical character recognition (OCR), vision models, and large language models (LLMs) to transform heterogeneous documents into structured candidate profiles. This capability creates an…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Nullspan: Single-Pass Grounded Extraction, Calibrated Abstention, and Tree-Isolated 8K Typed Decisions with Zero Output Tokens**  
-- **Date:** 2026-12-08
-- **Authors:** Hemanth HM
-- **Link:** https://arxiv.org/abs/2612.12539v1
-- **Security insight:** Production data extraction and workflow routing pipelines rely on autoregressive LLMs constrained to emit JSON token by token, causing four structural failure modes: per-token latency and output-token billing on multi-field documents, forged values under…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**SRGuard: Step-by-Step Reasoning Guard Against Indirect Prompt Injection in LLM Agents**  
-- **Date:** 2026-12-08
-- **Authors:** Qiang Yu, Chuanyi Liu
-- **Link:** https://arxiv.org/abs/2612.12436v1
-- **Security insight:** Indirect prompt injection (IPI) embeds malicious instructions in tool responses and induces large language model (LLM) agents to issue unauthorized tool calls. Existing defenses either leave a high attack success rate (ASR) or block most attacks at the cost…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 ### RAG & Retrieval Attacks
