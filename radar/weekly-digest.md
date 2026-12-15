@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-15 (UTC)
+
+Top items:
+
+- **Benchmarking hosted and local System One models on regulated and sensitive text** (2026-12-14) [Prompt Injection]  
+  https://arxiv.org/abs/2612.22646v1
+
+- **Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls** (2026-12-14) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.22175v1
+
+- **Be Careful What LLM Agents Automate in HPC Scientific Workflows** (2026-12-14) [Prompt Injection]  
+  https://arxiv.org/abs/2612.21307v1
+
+- **AI Agent Governance with Formal Verification** (2026-12-12) [Prompt Injection]  
+  https://arxiv.org/abs/2612.19882v1
+
+- **Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses** (2026-12-12) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.19745v1
+
+- **Decision Models as Safety Judges for LLM Agents: An Empirical Study** (2026-12-12) [Adversarial ML]  
+  https://arxiv.org/abs/2612.19660v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-14 (UTC)
 
 Top items:
