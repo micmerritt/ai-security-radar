@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-15**_
+_Last updated (UTC): **2026-12-16**_
 
 ## What this is
 
@@ -14,11 +14,32 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 
 ### Prompt Injection
 
+**Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy**  
+- **Date:** 2026-12-15
+- **Authors:** Sanghyeok Park, Ik-hwan Kim, Soohyuk Jang et al.
+- **Link:** https://arxiv.org/abs/2612.23993v1
+- **Security insight:** Large language models are used as agents that call external tools and reason over the returned content. This capability exposes them to indirect prompt injection (IPI), in which malicious instructions embedded in tool outputs can redirect an agent toward an…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols**  
+- **Date:** 2026-12-14
+- **Authors:** Markiian Chaklosh, Kamil Faber, Bartłomiej Śnieżyński
+- **Link:** https://arxiv.org/abs/2612.23265v1
+- **Security insight:** Architectural defenses such as CaMeL, Progent, ROPE and FORGE stop prompt injection by constraining where tool-call arguments come from or which calls may run. They assume that the attacker controls the data an agent reads. We ask whether they still help when…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
 **Benchmarking hosted and local System One models on regulated and sensitive text**  
 - **Date:** 2026-12-14
 - **Authors:** Shaman Narayanasamy
 - **Link:** https://arxiv.org/abs/2612.22646v1
 - **Security insight:** System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**  
+- **Date:** 2026-12-14
+- **Authors:** Chijin Zhou, Quan Zhang, Gwihwan Go et al.
+- **Link:** https://arxiv.org/abs/2612.23098v1
+- **Security insight:** Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources. As such systems gain real privileges, they correspondingly introduce…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Be Careful What LLM Agents Automate in HPC Scientific Workflows**  
@@ -49,42 +70,14 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** Large language models are increasingly vulnerable to privacy attacks at inference time, including model inversion, training data extraction, and prompt injection. Prior research on privacy attacks against LLMs has largely emphasized improving attack success,…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Automated Brand Impersonation Detection through Proactive Domain Discovery and AI-Assisted Classification**  
-- **Date:** 2026-12-11
-- **Authors:** Bence Korpa, Gergely Zsolt Kovács, Richard A. Dubniczky
-- **Link:** https://arxiv.org/abs/2612.18826v1
-- **Security insight:** Phishing sites that impersonate a brand are often overlooked by traditional phishing detection. We present a pipeline that protects a single brand, from domain discovery to analyst review. A CatBoost classifier screens the domains of newly issued certificates…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**No Words Needed: Automated Semantic Prompt Injection via Text-Free Images**  
-- **Date:** 2026-12-11
-- **Authors:** Chih Yang, Jia-Hong Wang, Jiahao Peng et al.
-- **Link:** https://arxiv.org/abs/2612.18611v1
-- **Security insight:** Input guardrails for multimodal large language models (MLLMs) mostly look for harmful intent that is written: in the prompt, in text rendered into an image, or in a caption derived from it. We study what happens when the intent is depicted instead. Semantic…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**RefCompiler: Compiling Declarative Specifications over Opaque Data References for Tool-Augmented LLM Agents**  
-- **Date:** 2026-12-11
-- **Authors:** Xiangcheng Zhan, Zile Chen
-- **Link:** https://arxiv.org/abs/2612.18054v1
-- **Security insight:** Tool-augmented large language model (LLM) agents increasingly query structured tabular databases to generate interactive visualizations and analytical reports. However, achieving faithful data-bound artifact synthesis remains difficult because existing…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**AttnShield: Detecting Prompt-Injection Attacks on Private LLM Inference**  
-- **Date:** 2026-12-11
-- **Authors:** Songze Li, Yijun Yu, Hao Guo et al.
-- **Link:** https://arxiv.org/abs/2612.19208v1
-- **Security insight:** Private LLM inference effectively protects both user inputs and model parameters from exposure. However, this setting inadvertently facilitates a potential malicious adversary. For instance, while prompt injection attacks are detected in plaintext by…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**TOAST: Requirement Compilation and Trusted Refinement against Prompt Injection**  
-- **Date:** 2026-12-11
-- **Authors:** Ruofan Liu, Yun Lin, Jin Song Dong
-- **Link:** https://arxiv.org/abs/2612.17952v1
-- **Security insight:** Indirect prompt injection (IPI) hijacks LLM-based tool-calling agents through instructions hidden in tool outputs. System-level defenses enforce security outside the model, but decide which data may affect the run in coarse or uncertain ways. Plan-based and…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
 ### RAG & Retrieval Attacks
+
+**ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure**  
+- **Date:** 2026-12-15
+- **Authors:** Guanqiao Chen, Qian Lin, Guanxu Yu et al.
+- **Link:** https://arxiv.org/abs/2612.24421v1
+- **Security insight:** Foundation-model agents plan over tool catalogs far larger than their context, so a pre-planning step must decide which actions the planner may use. Today this step ranks tools by relevance, like document retrieval, and breaks two planning invariants: a plan…
+- **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
 
 **Divide and Poison: Dispersed RAG Poisoning Evades Similarity-Based Defenses**  
 - **Date:** 2026-12-12
@@ -103,6 +96,13 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
 
 ### Agent & Tool Security
+
+**Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games**  
+- **Date:** 2026-12-14
+- **Authors:** Ruiyang Xu, Shimeng Dai, Xinyu Qiu et al.
+- **Link:** https://arxiv.org/abs/2612.23339v1
+- **Security insight:** Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact…
+- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
 
 **Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls**  
 - **Date:** 2026-12-14
