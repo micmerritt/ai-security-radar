@@ -32,6 +32,38 @@ Build idea (manual):
 
 ---
 
+## Radar Run — 2026-12-16 (UTC)
+
+Top items:
+
+- **ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure** (2026-12-15) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.24421v1
+
+- **Defending Agents against Indirect Prompt Injection with an Adaptive Taxonomy** (2026-12-15) [Prompt Injection]  
+  https://arxiv.org/abs/2612.23993v1
+
+- **Scalable Runtime Safety Enforcement for Tool-Using LLM Agents via Learned Safety Games** (2026-12-14) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.23339v1
+
+- **When the Agent's Model Is the Attacker: Prompt-Injection Defenses as Control Protocols** (2026-12-14) [Prompt Injection]  
+  https://arxiv.org/abs/2612.23265v1
+
+- **Benchmarking hosted and local System One models on regulated and sensitive text** (2026-12-14) [Prompt Injection]  
+  https://arxiv.org/abs/2612.22646v1
+
+- **Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls** (2026-12-14) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.22175v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-15 (UTC)
 
 Top items:
