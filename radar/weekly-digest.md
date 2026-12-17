@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-17 (UTC)
+
+Top items:
+
+- **Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents** (2026-12-16) [Prompt Injection]  
+  https://arxiv.org/abs/2612.26947v1
+
+- **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (2026-12-16) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.26529v1
+
+- **Delegation Is the Attack Surface: Indirect Prompt Injection as Forgery in Coding Agents** (2026-12-16) [Prompt Injection]  
+  https://arxiv.org/abs/2612.26127v1
+
+- **SafeServe: Securing LLM Agents via Introspective Serving** (2026-12-15) [Prompt Injection]  
+  https://arxiv.org/abs/2612.25579v1
+
+- **ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security** (2026-12-15) [Prompt Injection]  
+  https://arxiv.org/abs/2612.25451v1
+
+- **ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure** (2026-12-15) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.24421v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-16 (UTC)
 
 Top items:
