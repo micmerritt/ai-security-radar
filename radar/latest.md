@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-17**_
+_Last updated (UTC): **2026-12-18**_
 
 ## What this is
 
@@ -13,6 +13,20 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models**  
+- **Date:** 2026-12-17
+- **Authors:** Dat Nguyen, Thong Bach, Truyen Tran
+- **Link:** https://arxiv.org/abs/2612.28745v1
+- **Security insight:** Masked diffusion language models such as LLaDA and Dream decode tokens in parallel under bidirectional attention, exposing even preference-aligned models to prefilled response anchors and masked prompt-slot attacks with 64-84% attack success rates. Existing…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents**  
+- **Date:** 2026-12-17
+- **Authors:** Zezhong Ren, Yuan Li, Yuqing Zhang et al.
+- **Link:** https://arxiv.org/abs/2612.28020v1
+- **Security insight:** Prompt injection poses a fundamental authorization challenge for LLM agents. Attackers can induce unauthorized actions without bypassing tool permissions. They exploit the gap between an agent's capabilities and the user's task-specific intent. This gap is…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents**  
 - **Date:** 2026-12-16
@@ -63,27 +77,6 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** System One models (SOMs) answer a question about a piece of text with a typed answer, such as yes or no, a class label and/or a probability, in a single call. Jev, a hosted SOM by TypeSafe, was released on 15 September 2026. Subsequently, open SOMs followed…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Understanding External Input Surfaces in Agentic Systems: A Taint-Guided Study of OpenClaw**  
-- **Date:** 2026-12-14
-- **Authors:** Chijin Zhou, Quan Zhang, Gwihwan Go et al.
-- **Link:** https://arxiv.org/abs/2612.23098v1
-- **Security insight:** Agentic systems are reshaping human-computer interaction by allowing users to specify goals in natural language while the system plans and acts across tools, applications, and resources. As such systems gain real privileges, they correspondingly introduce…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Be Careful What LLM Agents Automate in HPC Scientific Workflows**  
-- **Date:** 2026-12-14
-- **Authors:** Qinrun Dai, Chien-Wei Huang, Ruitong Liu et al.
-- **Link:** https://arxiv.org/abs/2612.21307v1
-- **Security insight:** Domain scientists increasingly use large language model (LLM) agents on High Performance Computing (HPC) systems to automate research tasks under their own accounts, yet the security implications remain unclear. Prior agent-security studies focus on prompt…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**AI Agent Governance with Formal Verification**  
-- **Date:** 2026-12-12
-- **Authors:** Jie-Jing Shao, Xiao-Wen Yang, Tao Han et al.
-- **Link:** https://arxiv.org/abs/2612.19882v1
-- **Security insight:** Institutions deploying AI agents built on large language models (LLMs) need assurance that their rules are followed. Current agent governance is typically model-centric: alignment training and prompt engineering reduce violations but cannot rule them out…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
 ### RAG & Retrieval Attacks
 
 **ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure**  
@@ -92,6 +85,24 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Link:** https://arxiv.org/abs/2612.24421v1
 - **Security insight:** Foundation-model agents plan over tool catalogs far larger than their context, so a pre-planning step must decide which actions the planner may use. Today this step ranks tools by relevance, like document retrieval, and breaks two planning invariants: a plan…
 - **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
+
+### Model Extraction & Privacy
+
+**A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation**  
+- **Date:** 2026-12-16
+- **Authors:** G. Niklas Norén, José Antonio Maza Larrea, Jim W. Barrett
+- **Link:** https://arxiv.org/abs/2612.27260v1
+- **Security insight:** Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements limit assessment depth in duplicate screening, so false positives and missed duplicates remain. Objective: To…
+- **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
+
+### Adversarial ML
+
+**Negotiation-Based Attacks on Language Model Agents**  
+- **Date:** 2026-12-17
+- **Authors:** Abhimanyu Hans, Octavian Suciu, Kassem Fawaz et al.
+- **Link:** https://arxiv.org/abs/2612.29325v1
+- **Security insight:** LLM agents increasingly act on users' behalf, and as services deploy agents of their own, these agents interact with each other over multi-turn conversations. Whether sharing a piece of user information is appropriate depends on the task, so a user agent…
+- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
 
 ### Agent & Tool Security
 
@@ -107,11 +118,4 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Authors:** Ruiyang Xu, Shimeng Dai, Xinyu Qiu et al.
 - **Link:** https://arxiv.org/abs/2612.23339v1
 - **Security insight:** Tool-using large language model (LLM) agents increasingly operate as stateful software systems, making safe execution of external actions a key reliability concern. Prompt-injection attacks can induce harmful tool calls, while runtime defenses based on exact…
-- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
-
-**Who Guards the Guard? Measuring and Enforcing Execution Integrity of AI Coding-Agent Security Controls**  
-- **Date:** 2026-12-14
-- **Authors:** Xinhua Xiao
-- **Link:** https://arxiv.org/abs/2612.22175v1
-- **Security insight:** A guard can deny a coding agent's tool call after making an unauthorized change. The host can honor the denial while the change persists. The Agent Enforcement Integrity Framework (AEIF) evaluates guard effects, host mediation, and tool effects per…
 - **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
