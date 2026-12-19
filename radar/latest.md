@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-18**_
+_Last updated (UTC): **2026-12-19**_
 
 ## What this is
 

@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-19 (UTC)
+
+Top items:
+
+- **Negotiation-Based Attacks on Language Model Agents** (2026-12-17) [Adversarial ML]  
+  https://arxiv.org/abs/2612.29325v1
+
+- **Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models** (2026-12-17) [Prompt Injection]  
+  https://arxiv.org/abs/2612.28745v1
+
+- **Hercules' Rebuke: Mission-Scoped Runtime Monitoring for LLM Agents** (2026-12-17) [Prompt Injection]  
+  https://arxiv.org/abs/2612.28020v1
+
+- **Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents** (2026-12-16) [Prompt Injection]  
+  https://arxiv.org/abs/2612.26947v1
+
+- **Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation** (2026-12-16) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.26529v1
+
+- **A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation** (2026-12-16) [Model Extraction & Privacy]  
+  https://arxiv.org/abs/2612.27260v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-18 (UTC)
 
 Top items:
