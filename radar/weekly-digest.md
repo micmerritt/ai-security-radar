@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-21 (UTC)
+
+Top items:
+
+- **PolyClone: Probe-Anchored Multi-Domain Model Extraction** (2026-12-18) [Model Extraction & Privacy]  
+  https://arxiv.org/abs/2612.31139v1
+
+- **AuthDiff: Measuring and Constraining Authorization Drift in LLM Agents** (2026-12-18) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.29904v1
+
+- **Capability-Preserving Payload Injection in Open-Weight LLMs: Vulnerability Characterization, Limits, and Defense** (2026-12-17) [Other (Review)]  
+  https://arxiv.org/abs/2612.29739v1
+
+- **When Signs Give the Orders: A Security Analysis of Tool Hijacking by Indirect Prompt Injection in Agentic Autonomous Driving** (2026-12-17) [Prompt Injection]  
+  https://arxiv.org/abs/2612.29683v1
+
+- **Negotiation-Based Attacks on Language Model Agents** (2026-12-17) [Adversarial ML]  
+  https://arxiv.org/abs/2612.29325v1
+
+- **Two-Stage Hidden-State Safety Monitoring for Masked Diffusion Language Models** (2026-12-17) [Prompt Injection]  
+  https://arxiv.org/abs/2612.28745v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-20 (UTC)
 
 Top items:
