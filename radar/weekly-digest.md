@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-22 (UTC)
+
+Top items:
+
+- **Provenance-Grounded Runtime Enforcement for Agentic SOC Assistants under Prompt Injection** (2026-12-21) [Prompt Injection]  
+  https://arxiv.org/abs/2612.34533v1
+
+- **Causal Pathways of Residual Steering and Its Complementarity with Prompt Defenses Against Indirect Prompt Injection in Mixture-of-Experts Language Models** (2026-12-21) [Prompt Injection]  
+  https://arxiv.org/abs/2612.34443v1
+
+- **REPLAIER: Investigation of Cross-platform Isolation and Monitoring Mechanisms for AI Agents** (2026-12-21) [Prompt Injection]  
+  https://arxiv.org/abs/2612.34437v1
+
+- **Seeing the Past or Reading the Label? Claim-Level Measurement of Text Reliance and Error Propagation in VLM Descriptions of Historical Photographs** (2026-12-21) [Prompt Injection]  
+  https://arxiv.org/abs/2612.33987v1
+
+- **Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants** (2026-12-20) [Adversarial ML]  
+  https://arxiv.org/abs/2612.33442v1
+
+- **PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies** (2026-12-19) [Prompt Injection]  
+  https://arxiv.org/abs/2612.32569v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-21 (UTC)
 
 Top items:
