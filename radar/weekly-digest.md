@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-23 (UTC)
+
+Top items:
+
+- **AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents** (2026-12-22) [Prompt Injection]  
+  https://arxiv.org/abs/2612.36688v1
+
+- **Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents** (2026-12-22) [Prompt Injection]  
+  https://arxiv.org/abs/2612.36512v1
+
+- **DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs** (2026-12-22) [Prompt Injection]  
+  https://arxiv.org/abs/2612.36208v1
+
+- **Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models** (2026-12-22) [Prompt Injection]  
+  https://arxiv.org/abs/2612.36131v1
+
+- **Prompting Strategies and Confidence Filtering in Agentic LLM Vulnerability Detection: An Empirical Study** (2026-12-21) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.35982v1
+
+- **FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems** (2026-12-21) [Prompt Injection]  
+  https://arxiv.org/abs/2612.35728v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-22 (UTC)
 
 Top items:
