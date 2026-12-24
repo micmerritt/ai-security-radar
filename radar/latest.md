@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-23**_
+_Last updated (UTC): **2026-12-24**_
 
 ## What this is
 
@@ -13,6 +13,27 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Securing Agentic AI with OS-Level Intent-Driven Capabilities**  
+- **Date:** 2026-12-23
+- **Authors:** Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos et al.
+- **Link:** https://arxiv.org/abs/2612.38895v1
+- **Security insight:** AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**  
+- **Date:** 2026-12-23
+- **Authors:** Sudalai Rajkumar, Sairaam Varadarajan
+- **Link:** https://arxiv.org/abs/2612.38423v1
+- **Security insight:** Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems**  
+- **Date:** 2026-12-22
+- **Authors:** Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller et al.
+- **Link:** https://arxiv.org/abs/2612.37946v1
+- **Security insight:** In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents**  
 - **Date:** 2026-12-22
@@ -77,20 +98,6 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** National libraries and archives hold millions of under-catalogued historical images. Whether a vision-language model (VLM) sees the photograph or just reads its printed caption can determine whether AI cataloguing enriches the historical record or quietly…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**PhantomMail: Misleading LLM Email Assistants with Hidden Text and Impostor Replies**  
-- **Date:** 2026-12-19
-- **Authors:** Mengxiao Wang, Nitesh Saxena
-- **Link:** https://arxiv.org/abs/2612.32569v1
-- **Security insight:** Large language model (LLM) assistants now read the user's Gmail, summarize it and draft replies. Prior work treats the risk as prompt injection, in which an email carries an instruction that hijacks the assistant, and defenses detect or demote such…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Surrogate-Based Protection Against System Prompt Leakage in Third-Party LLM Services**  
-- **Date:** 2026-12-19
-- **Authors:** Haowen Pan, Xun Yang, Rong Dai et al.
-- **Link:** https://arxiv.org/abs/2612.32338v1
-- **Security insight:** System prompts play a critical role in guiding the behavior of large language models (LLMs), yet they remain highly vulnerable to prompt leakage attacks that attempt to extract hidden instructions. Existing defense methods, such as defensive prompting and…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
 ### Adversarial ML
 
 **Signed but Never Verified: Securing OAuth Delegation against Prompt-Injected LLM Assistants**  
@@ -108,12 +115,3 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Link:** https://arxiv.org/abs/2612.35982v1
 - **Security insight:** Large Language Model (LLM) agents are increasingly used for vulnerability detection. They often leverage confidence filters and non-neutral prompts, e.g., instructing the model to act like an expert, telling it that a vulnerability is present, or framing the…
 - **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
-
-### Other (Review)
-
-**Loud Alarms, Missed Bugs: How Expert Personas and Prompt Framing Skew LLM Vulnerability Detection**  
-- **Date:** 2026-12-19
-- **Authors:** Yang Lu, Wujie Xiong, Rabimba Karanjai et al.
-- **Link:** https://arxiv.org/abs/2612.31867v1
-- **Security insight:** Large language model (LLM) code reviewers rely on prompts that specify how to review code and when to raise concerns. Yet evaluations rarely disclose these prompts. Verdict-level scoring also conflates how often a reviewer raises an alert (alert propensity)…
-- **Build idea:** Turn this into a repeatable check: a small reproducer, dataset slice, or CI test for the described risk.
