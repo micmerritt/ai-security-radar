@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-26 (UTC)
+
+Top items:
+
+- **ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents** (2026-12-24) [Prompt Injection]  
+  https://arxiv.org/abs/2612.41074v1
+
+- **Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth** (2026-12-24) [Prompt Injection]  
+  https://arxiv.org/abs/2612.40648v1
+
+- **TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report** (2026-12-24) [Prompt Injection]  
+  https://arxiv.org/abs/2612.40402v1
+
+- **Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection** (2026-12-24) [Prompt Injection]  
+  https://arxiv.org/abs/2612.40396v1
+
+- **Improving Attacks on Agents with Adversarial Decision Support** (2026-12-24) [Prompt Injection]  
+  https://arxiv.org/abs/2612.40277v1
+
+- **Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems** (2026-12-23) [Prompt Injection]  
+  https://arxiv.org/abs/2612.39801v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-25 (UTC)
 
 Top items:
