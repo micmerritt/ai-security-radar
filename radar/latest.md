@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-28**_
+_Last updated (UTC): **2026-12-29**_
 
 ## What this is
 
@@ -13,6 +13,69 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**  
+- **Date:** 2026-12-28
+- **Authors:** Travis Lelle
+- **Link:** https://arxiv.org/abs/2612.45073v1
+- **Security insight:** US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies**  
+- **Date:** 2026-12-28
+- **Authors:** Itamar Eliakim, Yoni Birman
+- **Link:** https://arxiv.org/abs/2612.44514v1
+- **Security insight:** Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Agentic AI in System-on-Chip Design and Verification: A Survey**  
+- **Date:** 2026-12-28
+- **Authors:** Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang et al.
+- **Link:** https://arxiv.org/abs/2612.44367v1
+- **Security insight:** Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees**  
+- **Date:** 2026-12-27
+- **Authors:** Zedian Shao, Jehad Hussein, Teodora Baluta
+- **Link:** https://arxiv.org/abs/2612.43636v1
+- **Security insight:** When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**  
+- **Date:** 2026-12-27
+- **Authors:** Mahyar Mahmoudi, Tieming Liu
+- **Link:** https://arxiv.org/abs/2612.43355v1
+- **Security insight:** Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection**  
+- **Date:** 2026-12-26
+- **Authors:** Michael Eniolade, Hemant Kumar B K, Zitha Sasindran et al.
+- **Link:** https://arxiv.org/abs/2612.43005v1
+- **Security insight:** A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**  
+- **Date:** 2026-12-26
+- **Authors:** Cheng Li, Peichun Hua, Yibo Huang et al.
+- **Link:** https://arxiv.org/abs/2612.42606v1
+- **Security insight:** Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification**  
+- **Date:** 2026-12-25
+- **Authors:** Zunjie Xiao, Tianhang Liu, Yinglin Zhang et al.
+- **Link:** https://arxiv.org/abs/2612.41752v1
+- **Security insight:** Cataract is a leading cause of blindness and vision impairment worldwide. Limited annotated data and high computational costs make it challenging to develop accurate and reliable models for automated cataract classification. Prompt learning and adapter…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection**  
+- **Date:** 2026-12-25
+- **Authors:** Zhengqing Liu, Han Fang, Zehua Ma et al.
+- **Link:** https://arxiv.org/abs/2612.41719v1
+- **Security insight:** Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**  
 - **Date:** 2026-12-24
@@ -28,88 +91,27 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**TriageGuard: Evidence-Cited Memory Forensics and Cryptographic Malware Triage with an Injection-Resistant LLM Report**  
+**Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses**  
 - **Date:** 2026-12-24
-- **Authors:** Sagnik Basu, Arjun Mittal
-- **Link:** https://arxiv.org/abs/2612.40402v1
-- **Security insight:** Ransomware and credential-stealing malware leave their most useful evidence in RAM: injected code, the ciphers they load, live keys and session tokens. Existing tools each answer one part of the question, and large language models (LLMs) that could write the…
+- **Authors:** Noah Pursell, Anindya Maiti
+- **Link:** https://arxiv.org/abs/2612.41462v1
+- **Security insight:** Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM. However, these…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Compare the Effects, Not the Run: Typed-Effect Metamorphic Testing for LLM-Agent Prompt Injection**  
-- **Date:** 2026-12-24
-- **Authors:** Wei Ma
-- **Link:** https://arxiv.org/abs/2612.40396v1
-- **Security insight:** LLM agents act through tools, making them targets for indirect prompt injection: an attacker hides an instruction in content the agent reads, and the agent runs it. Measuring robustness faces a test-oracle problem: no automatic criterion says what the agent…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### Agent & Tool Security
 
-**Improving Attacks on Agents with Adversarial Decision Support**  
-- **Date:** 2026-12-24
-- **Authors:** Roman Belaire, Ramayya Krishnan
-- **Link:** https://arxiv.org/abs/2612.40277v1
-- **Security insight:** LLM-powered agents interact autonomously with the world by using software tools to understand and complete long-running tasks. To evaluate such agents and understand how they can be led to fail (for example, execute unsafe code or leak private information), a…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+**Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens**  
+- **Date:** 2026-12-27
+- **Authors:** Gaoyuan Du, Nasir U. Eisty, Siwei Cui et al.
+- **Link:** https://arxiv.org/abs/2612.43901v1
+- **Security insight:** Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method:…
+- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
 
-**Scout-and-Probe: Online Label-Free Monitor for Multi-Agent Systems**  
-- **Date:** 2026-12-23
-- **Authors:** Terry Feng, Yuxiao Li, Di Wu
-- **Link:** https://arxiv.org/abs/2612.39801v1
-- **Security insight:** LLM-based multi-agent systems (MAS) are vulnerable to attacks through inter-agent interactions. Supervised monitors trained on agents' internal activations are effective detectors, but cannot be deployed without pre-existing examples, while label-free…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### Other (Review)
 
-**Securing Agentic AI with OS-Level Intent-Driven Capabilities**  
-- **Date:** 2026-12-23
-- **Authors:** Miguel Lourenço, Matthias Neugschwandtner, Nuno Santos et al.
-- **Link:** https://arxiv.org/abs/2612.38895v1
-- **Security insight:** AI agents are increasingly deployed to perform complex real-world tasks, enabling unprecedented levels of automation and flexibility. However, this emerging paradigm challenges existing system-level security models, which were designed around static and…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**IndicDetX: A Suite of Detection Benchmarks for Indian-Language Text Pipelines**  
-- **Date:** 2026-12-23
-- **Authors:** Sudalai Rajkumar, Sairaam Varadarajan
-- **Link:** https://arxiv.org/abs/2612.38423v1
-- **Security insight:** Language-model pipelines in India commonly run detectors before and after the model: they redact personal data and secrets, block prompt injection, filter scams and moderate unsafe content. These detectors meet text in a dozen Indian languages, typed in…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Beyond a Single Agent: Information-Flow Control Against Prompt Infection in Multi-Agent LLM Systems**  
-- **Date:** 2026-12-22
-- **Authors:** Marlena Flüh, Tolga Erdönmez, Johannes Lohmöller et al.
-- **Link:** https://arxiv.org/abs/2612.37946v1
-- **Security insight:** In LLM-based multi-agent systems, the well-studied problem of prompt injection escalates since a single injected payload can propagate through routine inter-agent messages. This phenomenon is known as prompt infection. By exploiting inter-agent trust, prompt…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**AGENTGUARD: Authenticated Delegation and Just-in-Time Policy Synthesis for Securing LLM Agents**  
-- **Date:** 2026-12-22
-- **Authors:** Radouane Bouchekir, Damir Safin, Dian Balta
-- **Link:** https://arxiv.org/abs/2612.36688v1
-- **Security insight:** Large language model (LLM) agents increasingly act on users' behalf through external tools and services, exposing a gap between authentication and task-level authorization. Today an agent acts under a bearer credential that impersonates the user. Such a…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Entropy Signatures of Adversarial Suffixes for Indirect Prompt Injection in Tool-Using LLM Agents**  
-- **Date:** 2026-12-22
-- **Authors:** Mohammed Alshaalan, Miguel R. D. Rodrigues
-- **Link:** https://arxiv.org/abs/2612.36512v1
-- **Security insight:** Tool-using large language model (LLM) agents are vulnerable to indirect prompt injection: an adversarial instruction hidden in a tool observation. We study defended cases where the bare injection fails but a fluent, optimization-based adversarial suffix…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**DepthGate: Depth-Aware Gated Steering for Instruction-Data Separation in LLMs**  
-- **Date:** 2026-12-22
-- **Authors:** Guiyi Zeng, Wei Liu, Junqing Yu et al.
-- **Link:** https://arxiv.org/abs/2612.36208v1
-- **Security insight:** Large language models often process trusted instructions that specify the task and untrusted data that supply task-relevant content within the same context. Prompt injection arises when adversarial instructions embedded in untrusted data override the trusted…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models**  
-- **Date:** 2026-12-22
-- **Authors:** Georgios Politis, Evangelos Pappas
-- **Link:** https://arxiv.org/abs/2612.36131v1
-- **Security insight:** Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts its positions backward…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-### Adversarial ML
-
-**From Security to Safety: Towards Non-Adversarial Risks of AI Agents**  
-- **Date:** 2026-12-23
-- **Authors:** Yukun Chen, Jiayuan Li, Yige Liu et al.
-- **Link:** https://arxiv.org/abs/2612.40619v1
-- **Security insight:** As AI agents increasingly enter production workflows and take autonomous actions, ensuring their safe and reliable operation becomes critical for real-world deployment. While existing research has extensively studied adversarial threats in Agent Security,…
-- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
+**The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group**  
+- **Date:** 2026-12-27
+- **Authors:** Yusuf Khalid Shire, Sang-Chul Kim
+- **Link:** https://arxiv.org/abs/2612.43617v1
+- **Security insight:** A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We…
+- **Build idea:** Turn this into a repeatable check: a small reproducer, dataset slice, or CI test for the described risk.

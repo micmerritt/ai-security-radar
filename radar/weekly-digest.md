@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-29 (UTC)
+
+Top items:
+
+- **Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models** (2026-12-28) [Prompt Injection]  
+  https://arxiv.org/abs/2612.45073v1
+
+- **Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies** (2026-12-28) [Prompt Injection]  
+  https://arxiv.org/abs/2612.44514v1
+
+- **Agentic AI in System-on-Chip Design and Verification: A Survey** (2026-12-28) [Prompt Injection]  
+  https://arxiv.org/abs/2612.44367v1
+
+- **Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens** (2026-12-27) [Agent & Tool Security]  
+  https://arxiv.org/abs/2612.43901v1
+
+- **CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees** (2026-12-27) [Prompt Injection]  
+  https://arxiv.org/abs/2612.43636v1
+
+- **The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group** (2026-12-27) [Other (Review)]  
+  https://arxiv.org/abs/2612.43617v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-28 (UTC)
 
 Top items:
