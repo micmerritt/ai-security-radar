@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-29**_
+_Last updated (UTC): **2026-12-30**_
 
 ## What this is
 
@@ -13,6 +13,20 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**  
+- **Date:** 2026-12-29
+- **Authors:** Weixian Deng, Zhiwei Xu, Xiaolin Peng et al.
+- **Link:** https://arxiv.org/abs/2612.46389v1
+- **Security insight:** Detect-then-remove defenses protect language model agents from indirect prompt injection by stripping suspicious spans from untrusted tool outputs. These spans can also contain facts essential to the task. We show how this overlap turns sanitization into an…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection**  
+- **Date:** 2026-12-29
+- **Authors:** Weikai Lu, Ziqian Zeng, Jiatai Zhou et al.
+- **Link:** https://arxiv.org/abs/2612.46006v1
+- **Security insight:** Applications built on Vision-Language Models (VLMs) often rely on untrusted external images to support user tasks, making them vulnerable to visual indirect prompt injection (IPI), in which malicious instructions embedded in images may hijack model behavior.…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models**  
 - **Date:** 2026-12-28
@@ -70,33 +84,23 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** Cataract is a leading cause of blindness and vision impairment worldwide. Limited annotated data and high computational costs make it challenging to develop accurate and reliable models for automated cataract classification. Prompt learning and adapter…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Did My Injection Work? The Execution-Feedback Gap in Black-Box Indirect Prompt Injection**  
-- **Date:** 2026-12-25
-- **Authors:** Zhengqing Liu, Han Fang, Zehua Ma et al.
-- **Link:** https://arxiv.org/abs/2612.41719v1
-- **Security insight:** Adaptive indirect prompt injection (IPI) relies on feedback to determine whether an attack has succeeded and how it should proceed. Yet receiving feedback does not necessarily reveal whether an injection has worked. In black-box settings with limited…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### Poisoning & Backdoors
 
-**ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents**  
-- **Date:** 2026-12-24
-- **Authors:** Bohao Liao, Boyu Deng, Qipeng Song et al.
-- **Link:** https://arxiv.org/abs/2612.41074v1
-- **Security insight:** Embodied agents follow natural language instructions by repeatedly observing and acting on their surroundings. External messages can distort an agent's interpretation of its task, and each action changes what the agent sees and does next. Existing safeguards…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+**Is Preventing Model Distillation Possible? A Theoretical Perspective**  
+- **Date:** 2026-12-29
+- **Authors:** Badih Ghazi, Pasin Manurangsi, Thomas Steinke
+- **Link:** https://arxiv.org/abs/2612.45912v1
+- **Security insight:** Proprietary AI models are publicly accessible via an API. Third parties can use this limited black-box access to help develop their own AI models by extracting training data. This practice is known as distillation (aka model extraction) and measures to…
+- **Build idea:** Build a minimal poisoning simulator plus simple detectors (trigger search, label flip tests, anomaly baselines).
 
-**Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth**  
-- **Date:** 2026-12-24
-- **Authors:** Li Shi, Shipei Qu, Xuangan Xiao et al.
-- **Link:** https://arxiv.org/abs/2612.40648v1
-- **Security insight:** System-level AI agents shipped on mainstream smartphones in 2026. These agents read the screen, inspect notifications, access the clipboard, and inject touch and text input across apps. Unlike standalone chatbots, they wire probabilistic language and vision-…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### Model Extraction & Privacy
 
-**Say More (or Less): Balancing Utility and Security in Dual LLM Prompt Injection Defenses**  
-- **Date:** 2026-12-24
-- **Authors:** Noah Pursell, Anindya Maiti
-- **Link:** https://arxiv.org/abs/2612.41462v1
-- **Security insight:** Indirect prompt injection lets an attacker redirect an LLM agent by planting unauthorized instructions in content the agent reads. Dual LLM designs defend against this attack by preventing untrusted content from reaching the planner LLM. However, these…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+**From Goal Competence to Predictive World Models in POMDPs**  
+- **Date:** 2026-12-29
+- **Authors:** Keshav Goyal, Suraj Yadav
+- **Link:** https://arxiv.org/abs/2612.45693v1
+- **Security insight:** What predictive information does competence across many goals reveal about a partially observed environment? We study finite communicating partially observable Markov decision processes, using only the first actions of a deterministic goal-conditioned policy.…
+- **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
 
 ### Agent & Tool Security
 

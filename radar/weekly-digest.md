@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-30 (UTC)
+
+Top items:
+
+- **Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents** (2026-12-29) [Prompt Injection]  
+  https://arxiv.org/abs/2612.46389v1
+
+- **CanaryIPI: Turning Model Susceptibility into a Defense against Visual Indirect Prompt Injection** (2026-12-29) [Prompt Injection]  
+  https://arxiv.org/abs/2612.46006v1
+
+- **Is Preventing Model Distillation Possible? A Theoretical Perspective** (2026-12-29) [Poisoning & Backdoors]  
+  https://arxiv.org/abs/2612.45912v1
+
+- **From Goal Competence to Predictive World Models in POMDPs** (2026-12-29) [Model Extraction & Privacy]  
+  https://arxiv.org/abs/2612.45693v1
+
+- **Should Chinese Open-Weight Language Models Be Trusted in Production? A Controlled Comparison of Five Chinese and Five US Models** (2026-12-28) [Prompt Injection]  
+  https://arxiv.org/abs/2612.45073v1
+
+- **Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies** (2026-12-28) [Prompt Injection]  
+  https://arxiv.org/abs/2612.44514v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-29 (UTC)
 
 Top items:
