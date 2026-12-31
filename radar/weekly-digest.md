@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2026-12-31 (UTC)
+
+Top items:
+
+- **Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries** (2026-12-30) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.48674v1
+
+- **Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems** (2026-12-30) [Prompt Injection]  
+  https://arxiv.org/abs/2612.47747v1
+
+- **When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility** (2026-12-30) [Adversarial ML]  
+  https://arxiv.org/abs/2612.47713v1
+
+- **SAGA: Self-Improving Agents with Guarantees under Adversarial Validation** (2026-12-30) [Adversarial ML]  
+  https://arxiv.org/abs/2612.47508v1
+
+- **SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls** (2026-12-29) [Poisoning & Backdoors]  
+  https://arxiv.org/abs/2612.47444v1
+
+- **Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents** (2026-12-29) [Prompt Injection]  
+  https://arxiv.org/abs/2612.46389v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2026-12-30 (UTC)
 
 Top items:

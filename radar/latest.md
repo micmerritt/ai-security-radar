@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-30**_
+_Last updated (UTC): **2026-12-31**_
 
 ## What this is
 
@@ -13,6 +13,13 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**  
+- **Date:** 2026-12-30
+- **Authors:** Zakaria Elghazzali, Kenneth Eaton
+- **Link:** https://arxiv.org/abs/2612.47747v1
+- **Security insight:** Multi-agent AI systems are usually hardened against adversarial content such as prompt injection, misinformation, or corrupted tool output by monitoring aggregate statistics such as how many agents are compromised or by treating the spread of their resistance…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Delete-to-Deceive: Weaponizing Prompt Injection Sanitizers in LLM Agents**  
 - **Date:** 2026-12-29
@@ -56,35 +63,23 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Ignore Previous Scores: Measurement Error in Prompt-Injection and Jailbreak Evaluations of LLMs**  
-- **Date:** 2026-12-27
-- **Authors:** Mahyar Mahmoudi, Tieming Liu
-- **Link:** https://arxiv.org/abs/2612.43355v1
-- **Security insight:** Attack success rate (ASR) is the headline number of jailbreak and prompt-injection research, yet it often rests on one judge, one wording of each attack and one sampling run. We treat a security evaluation as a measurement process and apply measurement-…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+### RAG & Retrieval Attacks
 
-**Who Guards the Guardrail? Stress-Testing Step-Level Agent Monitors against Prompt Injection**  
-- **Date:** 2026-12-26
-- **Authors:** Michael Eniolade, Hemant Kumar B K, Zitha Sasindran et al.
-- **Link:** https://arxiv.org/abs/2612.43005v1
-- **Security insight:** A monitor that reads an agent's tool output also reads text written by whoever controls that output. Can that text delay or suppress the monitor's first alert? We replay recorded agent runs, edit only the tool output, and compare each injected payload with a…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**SGuard: A Semantic Firewall for LLM Agents at the Network Gateway**  
-- **Date:** 2026-12-26
-- **Authors:** Cheng Li, Peichun Hua, Yibo Huang et al.
-- **Link:** https://arxiv.org/abs/2612.42606v1
-- **Security insight:** Large language model (LLM) agents are increasingly deployed in personal and enterprise environments, where they invoke tools to access data and act on users' behalf. They operate in an iterative loop: a remote model proposes tool calls, and a local runtime…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Pathology-Oriented Unified Parameter-Efficient Fine-Tuning for Cataract Classification**  
-- **Date:** 2026-12-25
-- **Authors:** Zunjie Xiao, Tianhang Liu, Yinglin Zhang et al.
-- **Link:** https://arxiv.org/abs/2612.41752v1
-- **Security insight:** Cataract is a leading cause of blindness and vision impairment worldwide. Limited annotated data and high computational costs make it challenging to develop accurate and reliable models for automated cataract classification. Prompt learning and adapter…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+**Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries**  
+- **Date:** 2026-12-30
+- **Authors:** Yi Chen
+- **Link:** https://arxiv.org/abs/2612.48674v1
+- **Security insight:** Cryptanalytic model extraction seeks functionally equivalent weight recovery of a black-box neural network up to unavoidable symmetries. Existing full-parameter Transformer attacks require continuous post-embedding inputs or idealized FP64 arithmetic; whether…
+- **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
 
 ### Poisoning & Backdoors
+
+**SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls**  
+- **Date:** 2026-12-29
+- **Authors:** Vivek Kumar Singh
+- **Link:** https://arxiv.org/abs/2612.47444v1
+- **Security insight:** AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with small CPU…
+- **Build idea:** Build a minimal poisoning simulator plus simple detectors (trigger search, label flip tests, anomaly baselines).
 
 **Is Preventing Model Distillation Possible? A Theoretical Perspective**  
 - **Date:** 2026-12-29
@@ -102,6 +97,22 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** What predictive information does competence across many goals reveal about a partially observed environment? We study finite communicating partially observable Markov decision processes, using only the first actions of a deterministic goal-conditioned policy.…
 - **Build idea:** Create a leakage test suite: can the system reveal secrets, training snippets, identifiers, or hidden policies?
 
+### Adversarial ML
+
+**When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility**  
+- **Date:** 2026-12-30
+- **Authors:** Haitao Su, Xikai Xiong, Zhongwen Li et al.
+- **Link:** https://arxiv.org/abs/2612.47713v1
+- **Security insight:** Blocking an unsafe tool call does not necessarily block its harmful effect, as an agent can retry or reroute until subsequent actions produce the same outcome, even without an external attacker or explicit instructions to bypass the guardrail. We call this…
+- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
+
+**SAGA: Self-Improving Agents with Guarantees under Adversarial Validation**  
+- **Date:** 2026-12-30
+- **Authors:** Jihun Hamm, Akshay Mehra, Yunbei Zhang
+- **Link:** https://arxiv.org/abs/2612.47508v1
+- **Security insight:** Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it…
+- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
+
 ### Agent & Tool Security
 
 **Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens**  
@@ -110,12 +121,3 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Link:** https://arxiv.org/abs/2612.43901v1
 - **Security insight:** Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method:…
 - **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
-
-### Other (Review)
-
-**The Cost of Per-Group Thresholds for Prompt-Injection Detectors When the Attacker Chooses the Group**  
-- **Date:** 2026-12-27
-- **Authors:** Yusuf Khalid Shire, Sang-Chul Kim
-- **Link:** https://arxiv.org/abs/2612.43617v1
-- **Security insight:** A prompt-injection detector can keep a fixed false-positive rate if its threshold is re-set on a stored reference of benign text. One global threshold spends this false-positive budget unevenly across benign groups, such as input channels and text formats. We…
-- **Build idea:** Turn this into a repeatable check: a small reproducer, dataset slice, or CI test for the described risk.
