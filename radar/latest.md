@@ -1,6 +1,6 @@
 # AI Security Radar
 
-_Last updated (UTC): **2026-12-31**_
+_Last updated (UTC): **2027-01-01**_
 
 ## What this is
 
@@ -13,6 +13,20 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 ## New / recent research (arXiv)
 
 ### Prompt Injection
+
+**Failed Jailbreaks Can Still Break Your LLM**  
+- **Date:** 2026-12-30
+- **Authors:** Chengzhi Martin Hu, Yan Scholten, Stephan Günnemann et al.
+- **Link:** https://arxiv.org/abs/2612.49454v1
+- **Security insight:** Evaluating the safety of large language models (LLMs) against jailbreak attacks typically focuses solely on if models comply with a harmful request. Because a failed jailbreak is considered the desired outcome, its downstream effects remain largely…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
+
+**Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal**  
+- **Date:** 2026-12-30
+- **Authors:** Bhavin Patel
+- **Link:** https://arxiv.org/abs/2612.50533v1
+- **Security insight:** LLM agents that read untrusted content can be steered by indirect prompt injection, and an agent with tools usually has a network path to act on it. We describe Volent, a sealed virtual machine image for running many agents under one supervisor. Its root…
+- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
 **Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems**  
 - **Date:** 2026-12-30
@@ -42,28 +56,14 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Security insight:** US agencies and companies are restricting Chinese open-weight language models, citing risks that include data leaving for China, hidden backdoors, weaker code for some users, and state narratives. I test these claims on five Chinese open-weight models…
 - **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
 
-**Forged Proprioception: Measurement-Forgery Prompt Injection in Vision-Language-Action Policies**  
-- **Date:** 2026-12-28
-- **Authors:** Itamar Eliakim, Yoni Birman
-- **Link:** https://arxiv.org/abs/2612.44514v1
-- **Security insight:** Some vision-language-action (VLA) policies encode a robot's joint and gripper measurements in the same token sequence as the task instruction. Of 30,641 public LeRobot checkpoints we classified on the Hugging Face Hub, 3,285 (10.7%) used this design. We study…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**Agentic AI in System-on-Chip Design and Verification: A Survey**  
-- **Date:** 2026-12-28
-- **Authors:** Muhammed Kawser Ahmed, Forcha Peter, Zhaoqi Wang et al.
-- **Link:** https://arxiv.org/abs/2612.44367v1
-- **Security insight:** Large language models (LLMs) can write hardware description code, but a single model response rarely meets the correctness, timing, and security requirements of a System-on-Chip (SoC). Recent work therefore places LLMs inside agents that plan, call electronic…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
-**CalIF: Semantic Steering for Prompt Injection Security with Probabilistic Guarantees**  
-- **Date:** 2026-12-27
-- **Authors:** Zedian Shao, Jehad Hussein, Teodora Baluta
-- **Link:** https://arxiv.org/abs/2612.43636v1
-- **Security insight:** When following user instructions, large language models (LLMs) often process data from untrusted sources. Such data may contain attacker-injected instructions that manipulate LLMs into following only the attacker's instructions.This threat, known as indirect…
-- **Build idea:** Create a prompt injection test corpus + evaluation harness for your agent or RAG pipeline.
-
 ### RAG & Retrieval Attacks
+
+**Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation**  
+- **Date:** 2026-12-31
+- **Authors:** Chengliang Liu, Liang-Bo Ning, Wenqi Fan et al.
+- **Link:** https://arxiv.org/abs/2612.50090v1
+- **Security insight:** Retrieval-Augmented Generation (RAG) enables reasoning language models to answer knowledge-intensive queries, but it also introduces an inference-cost attack surface in which a single injected passage induces excessively long chains of thought. Existing…
+- **Build idea:** Build a RAG poisoning harness: inject poisoned docs, measure retrieval changes, and capture failure modes.
 
 **Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries**  
 - **Date:** 2026-12-30
@@ -99,6 +99,13 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 
 ### Adversarial ML
 
+**TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems**  
+- **Date:** 2026-12-31
+- **Authors:** Samed Saka
+- **Link:** https://arxiv.org/abs/2612.50113v1
+- **Security insight:** Multi-agent Large Language Model (LLM) systems coordinate across peers, shared memories, Model Context Protocol (MCP) tools, and Agent-to-Agent (A2A) endpoints. While recent audits highlight severe internal-channel attacks, aggressive runtime filtering…
+- **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
+
 **When Agents Don't Take "No": Curbing Guardrail Evasion while Keeping Utility**  
 - **Date:** 2026-12-30
 - **Authors:** Haitao Su, Xikai Xiong, Zhongwen Li et al.
@@ -112,12 +119,3 @@ prompt injection, rag poisoning, llm jailbreak, adversarial machine learning, mo
 - **Link:** https://arxiv.org/abs/2612.47508v1
 - **Security insight:** Self-improving agents can reduce their loss by removing safeguards that a fixed test suite never exercises. We study adversarial validation, in which an attacker searches for a failing test for each proposed agent. We call an agent safe if, on every test, it…
 - **Build idea:** Build a robustness benchmark harness with standard perturbations and report concrete failure modes.
-
-### Agent & Tool Security
-
-**Do LLM Vulnerability Detection Agents Respond to Retrieved Evidence? A Counterfactual Audit with TrustLens**  
-- **Date:** 2026-12-27
-- **Authors:** Gaoyuan Du, Nasir U. Eisty, Siwei Cui et al.
-- **Link:** https://arxiv.org/abs/2612.43901v1
-- **Security insight:** Context: Large language model (LLM) vulnerability detection agents read repository code before judging whether it is vulnerable. Objective: We test whether their verdicts respond to the recorded defect, the vulnerability an official fix removed. Method:…
-- **Build idea:** Build a tool-call abuse harness: mutate inputs and verify tool constraints, permissions, and side effects.
