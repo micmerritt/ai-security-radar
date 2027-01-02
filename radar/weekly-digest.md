@@ -1,5 +1,37 @@
 # AI Security Radar Weekly Digest
 
+## Radar Run — 2027-01-02 (UTC)
+
+Top items:
+
+- **TrustContrast: A Minimal-Contrast Benchmark for Over-Refusal and Trust Boundaries in Multi-Agent LLM Systems** (2026-12-31) [Adversarial ML]  
+  https://arxiv.org/abs/2612.50113v1
+
+- **Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation** (2026-12-31) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.50090v1
+
+- **Failed Jailbreaks Can Still Break Your LLM** (2026-12-30) [Prompt Injection]  
+  https://arxiv.org/abs/2612.49454v1
+
+- **Volent: A Sealed, Attestable VM Image for LLM Agents with a Single Audited Egress Gate and a Side-Effect Journal** (2026-12-30) [Prompt Injection]  
+  https://arxiv.org/abs/2612.50533v1
+
+- **Full-Parameter Extraction of GPT-2-Style Transformers under Finite-Precision Discrete-Token Queries** (2026-12-30) [RAG & Retrieval Attacks]  
+  https://arxiv.org/abs/2612.48674v1
+
+- **Placement, Not Variance: Redefining the Axis of Security for Multi-Agent AI Systems** (2026-12-30) [Prompt Injection]  
+  https://arxiv.org/abs/2612.47747v1
+
+Theme signal (manual):
+
+- _Add 1–2 sentences after you skim the list. What pattern is emerging?_ 
+
+Build idea (manual):
+
+- _What should exist that does not exist yet?_ (tool, harness, lab, checklist)
+
+---
+
 ## Radar Run — 2027-01-01 (UTC)
 
 Top items:
